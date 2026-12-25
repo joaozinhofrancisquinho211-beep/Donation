@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Apoie o jogo</title>
+<meta name="claude:search" content="Página de doação via Pix para um jogo, com visual de templo grego ao pôr do sol. A pessoa escolhe um valor, vê as recompensas e copia a chave Pix.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=EB+Garamond:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ceu:#3d5a9e;--rosa:#c9829a;--ouro:#f4b45a;--pedra:#fbf0da;--marmore:#fffaf0;--tinta:#3b2714;--bronze:#8a5316;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--ceu:#151d3d;--rosa:#4d2f52;--ouro:#9a5a25;--pedra:#1f1710;--marmore:#2c2117;--tinta:#f7e7c6;--bronze:#f0b863}}
+:root[data-theme=dark]{color-scheme:dark;--ceu:#151d3d;--rosa:#4d2f52;--ouro:#9a5a25;--pedra:#1f1710;--marmore:#2c2117;--tinta:#f7e7c6;--bronze:#f0b863}
+*{box-sizing:border-box;margin:0}
+body{background:var(--pedra);color:var(--tinta);font:18px/1.5 "EB Garamond",Georgia,serif}
+h1,h2,.v{font-family:Cinzel,"Times New Roman",serif}
+header{background:linear-gradient(var(--ceu),var(--rosa) 55%,var(--ouro));text-align:center;padding:40px 16px 0;color:#fff}
+h1{font-size:clamp(2rem,8vw,3.4rem);line-height:1.15;text-shadow:0 2px 12px #0008}
+header p{text-shadow:0 1px 6px #000a;margin:8px 0 28px;font-size:1.15rem}
+.templo{max-width:520px;margin:auto}
+.frontao{height:56px;background:#e8b56a;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.friso{height:22px;background:repeating-linear-gradient(90deg,#a96f32 0 10px,#e8b56a 10px 30px)}
+.colunas{display:flex;justify-content:space-between;padding:0 10px;height:110px}
+.colunas i{width:8%;background:repeating-linear-gradient(90deg,#ffdc9c 0 4px,#c58a45 4px 7px);border-top:8px solid #e8b56a}
+.base{height:18px;background:#d9a35c;border-top:6px solid #f3c983}
+main{max-width:560px;margin:auto;padding:24px 16px 40px}
+h2{font-size:1.4rem;text-align:center;margin:8px 0 16px}
+label.op{display:block;background:var(--marmore);border:2px solid #c9974f66;border-top:8px double var(--bronze);padding:14px 16px;margin-bottom:14px;cursor:pointer}
+label.op:has(:checked){border-color:var(--bronze);box-shadow:0 0 0 3px var(--bronze)}
+.topo{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-weight:600}
+.v{margin-left:auto;font-size:1.3rem;color:var(--bronze)}
+ul{padding-left:22px;margin-top:6px}
+input[type=radio]{accent-color:var(--bronze);width:18px;height:18px}
+input[type=number]{width:100%;font:inherit;padding:10px;margin-top:8px;background:var(--pedra);color:var(--tinta);border:2px solid var(--bronze)}
+.pix{background:var(--marmore);border:3px double var(--bronze);padding:20px 16px;text-align:center;margin-top:24px}
+.chave{display:block;word-break:break-all;user-select:all;font-size:1rem;margin:10px 0;padding:10px;background:var(--pedra)}
+button{font:600 1.05rem Cinzel,serif;background:var(--bronze);color:var(--pedra);border:0;padding:14px;width:100%;cursor:pointer}
+:focus-visible{outline:3px solid var(--bronze);outline-offset:2px}
+form label{display:block;text-align:left;margin-bottom:12px}
+input:not([type=radio],[type=checkbox],[type=number]){display:block;width:100%;font:inherit;padding:10px;background:var(--pedra);color:var(--tinta);border:2px solid var(--bronze)}
+details{background:var(--marmore);padding:12px;margin-bottom:8px}summary{cursor:pointer;font-weight:600}
+section{margin-top:24px}
+#pagamento{margin:0 0 20px}#pagamento .pix{margin-top:8px}
+</style>
+</head>
+<body>
+<header>
+<h1>Ajude a erguer o nosso jogo</h1>
+<p>Cada doação é mais uma coluna no nosso templo.</p>
+<div class="templo" aria-hidden="true"><div class="frontao"></div><div class="friso"></div><div class="colunas"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="base"></div></div>
+</header>
+<main>
+<h2>Escolha sua oferenda</h2>
+<label class="op"><span class="topo"><input type="radio" name="o" value="5">Doador<span class="v">R$ 5,00</span></span>
+<ul><li>Entrada no grupo do WhatsApp para ajudar com ideias</li></ul></label>
+<label class="op"><span class="topo"><input type="radio" name="o" value="15">Super doador<span class="v">R$ 15,00</span></span>
+<ul><li>Entrada no grupo do WhatsApp</li><li>Seu nome citado no jogo ou nos créditos</li></ul></label>
+<label class="op"><span class="topo"><input type="radio" name="o" value="50">Irmão do jogo<span class="v">R$ 50,00</span></span>
+<ul><li>Todos os benefícios acima</li><li>Um personagem criado para você no jogo</li></ul></label>
+<label class="op"><span class="topo"><input type="radio" name="o" value="livre" id="livre">Personalizado<span class="v">Você escolhe</span></span>
+<input type="number" id="valor" min="1" step="0.01" inputmode="decimal" placeholder="Digite o valor em R$" aria-label="Valor em reais"></label>
+
+<div id="pagamento" hidden>
+<section class="pix">
+<h2>Pague com Pix</h2>
+<p id="resumo" aria-live="polite"></p>
+<span class="chave" id="chave">a1ba72b6-8de4-4b79-b11e-4b69606082dc</span>
+<button type="button" id="copiar">Copiar chave Pix</button>
+</section>
+<form class="pix" id="form">
+<label>Seu nome<input name="nome" required maxlength="80" autocomplete="name"></label>
+<label>Seu WhatsApp com DDD<input name="whatsapp" type="tel" required pattern="[0-9()+ \-]{10,20}" placeholder="(11) 91234-5678" autocomplete="tel"></label>
+<label class="ok"><input type="checkbox" required> Já fiz o Pix e autorizo o contato pelo WhatsApp</label>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
+<button id="enviar">Confirmar doação</button>
+<p id="status" role="status"></p>
+<p>Caso demoremos para entrar em contato, fale com <a href="mailto:euuredofc@gmail.com" style="color:var(--bronze)">euuredofc@gmail.com</a>.</p>
+</form>
+</div>
+<section>
+<h2>Perguntas do oráculo</h2>
+<details><summary>Quando recebo a recompensa?</summary><p>Depois que o criador conferir o seu Pix, ele falará com você pelo WhatsApp.</p></details>
+<details><summary>Para que servem meus dados?</summary><p>Seu nome e número são enviados por e-mail ao criador (pelo serviço FormSubmit) para entregar a recompensa.</p></details>
+<details><summary>Posso doar outro valor?</summary><p>Sim. A partir de R$ 5, R$ 15 ou R$ 50 você recebe a recompensa correspondente.</p></details>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let valor=0,recompensa='',opcao='';
+function atualizar(){
+ const m=document.querySelector('[name=o]:checked');
+ if(!m)return;
+ opcao=m.value;
+ valor=opcao==='livre'?parseFloat($('valor').value):+opcao;
+ const op=m.closest('label');
+ if(op.nextElementSibling!==$('pagamento'))op.after($('pagamento'));
+ $('pagamento').hidden=!(valor>0);
+ if(!(valor>0))return;
+ recompensa=valor>=50?'Irmão do jogo':valor>=15?'Super doador':valor>=5?'Doador':'Sem recompensa (abaixo de R$ 5,00)';
+ $('resumo').textContent='Valor: '+dinheiro()+'. Recompensa: '+recompensa+'.';
+}
+const nomeOpcao=()=>({5:'Doador',15:'Super doador',50:'Irmão do jogo',livre:'Personalizado'})[opcao];
+const dinheiro=()=>valor.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+document.querySelectorAll('[name=o]').forEach(r=>r.onchange=()=>{$('enviar').disabled=false;$('status').textContent='';atualizar()});
+$('valor').oninput=()=>{$('livre').checked=true;$('enviar').disabled=false;atualizar()};
+$('copiar').onclick=async()=>{
+ try{await navigator.clipboard.writeText($('chave').textContent);$('copiar').textContent='Chave copiada'}
+ catch(e){getSelection().selectAllChildren($('chave'));$('copiar').textContent='Chave selecionada: copie'}
+};
+$('form').onsubmit=async e=>{
+ e.preventDefault();
+ const f=new FormData(e.target);
+ if(f.get('_honey'))return;
+ if(!location.protocol.startsWith('http')){$('status').textContent='Abra o site pelo link da internet (https), não pelo arquivo.';return}
+ $('enviar').disabled=true;$('status').textContent='Enviando...';
+ let motivo='sem resposta do serviço de e-mail';
+ try{
+  const r=await fetch('https://formsubmit.co/ajax/euuredofc@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+   body:JSON.stringify({_subject:'Nova doação ('+nomeOpcao()+'): '+dinheiro(),_template:'table',Nome:f.get('nome'),WhatsApp:f.get('whatsapp'),'Opção':nomeOpcao(),Valor:dinheiro(),Recompensa:recompensa})});
+  const d=await r.json();
+  motivo=d.message||('código '+r.status);
+  if(!r.ok||String(d.success)!=='true')throw 0;
+  $('status').textContent='Dados enviados. Obrigado pelo apoio!';e.target.reset();
+  $('enviar').textContent='Confirmar doação';$('enviar').disabled=false;
+ }catch(x){
+  $('enviar').disabled=false;
+  $('enviar').textContent='Enviar novamente';
+  $('status').textContent='Não foi possível enviar ('+motivo+'). Toque em Enviar novamente ou mande um e-mail para euuredofc@gmail.com com seu nome, WhatsApp e valor.';
+ }
+};
+</script>
+</body>
+</html>
